@@ -1,0 +1,15 @@
+{
+  "name": "sysescolabackend",
+  "version": "1.0.0",
+  "description": "Sistema CRUD linguagem JS com banco MySQL",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "HellenLSN",
+  "license": "ISC",
+  "dependencies": {
+    "mysql2": "^3.24.6"
+  }
+}
